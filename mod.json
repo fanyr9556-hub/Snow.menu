@@ -1,3 +1,11 @@
-"id": "nightmare.nieve-menu",
-"name": "Nieve en el Menu",
-"developer": "nightmare",
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "nightmare.snow-menu",
+    "name": "Snow Menu",
+    "developer": "nightmare",
+    "description": "Nieve en el menu principal"
+}
